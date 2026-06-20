@@ -4,7 +4,7 @@ st.set_page_config(page_title="중등 국어 서논술형 정밀 채점 시스�
 
 st.title("🎯 국어과 서논술형 1~3세트 통합 자동 채점 시스템")
 st.subheader("교과협의회 루브릭 및 정밀 오개념 필터링 적용 버전")
-st.markdown("---")
+st.markdown("---"
 
 # 세트 선택 셀렉트박스
 set_choice = st.sidebar.selectbox("📂 채점할 문항 세트를 선택하세요:", ["1번 세트 (사회적 촉진/억제)", "2번 세트 (정전기의 특징)", "3번 세트 (음식과 삶)"])
